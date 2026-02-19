@@ -1,0 +1,40 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+.npm/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / Logs
+*.log
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Project specific
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
